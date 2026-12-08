@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "logpulse"
+version = "0.1.0"
+description = "Local log ingestion, querying, anomaly detection, and reporting"
+readme = "README.md"
+requires-python = ">=3.12"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+logpulse = "logpulse.cli:main"
+
+[tool.setuptools.data-files]
+"share/logpulse/fixtures" = [
+    "fixtures/apache.log",
+    "fixtures/nginx.log",
+    "fixtures/events.jsonl",
+    "fixtures/syslog.log",
+    "fixtures/custom.log",
+    "fixtures/dashboard.jsonl",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra"

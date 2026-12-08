@@ -1,0 +1,13 @@
+{"timestamp":"2026-12-01T09:01:00Z","source":"demo-checkout","status":200,"duration_ms":20,"message":"Dummy checkout completed"}
+{"timestamp":"2026-12-01T09:01:01Z","source":"demo-checkout","status":200,"duration_ms":19,"message":"Dummy checkout completed"}
+{"timestamp":"2026-12-01T09:01:02Z","source":"demo-checkout","status":200,"duration_ms":22,"message":"Dummy checkout completed"}
+{"timestamp":"2026-12-01T09:01:03Z","source":"demo-checkout","status":200,"duration_ms":20,"message":"Dummy checkout completed"}
+{"timestamp":"2026-12-01T09:01:04Z","source":"demo-checkout","status":200,"duration_ms":21,"message":"Dummy checkout completed"}
+{"timestamp":"2026-12-01T09:01:05Z","source":"demo-checkout","status":200,"duration_ms":18,"message":"Dummy checkout completed"}
+{"timestamp":"2026-12-01T09:01:06Z","source":"demo-checkout","status":200,"duration_ms":20,"message":"Dummy checkout completed"}
+{"timestamp":"2026-12-01T09:01:07Z","source":"demo-checkout","status":200,"duration_ms":19,"message":"Dummy checkout completed"}
+{"timestamp":"2026-12-01T09:02:00Z","source":"demo-checkout","status":503,"level":"ERROR","duration_ms":880,"message":"Dummy upstream timeout"}
+{"timestamp":"2026-12-01T09:02:02Z","source":"demo-checkout","status":503,"level":"ERROR","duration_ms":920,"message":"Dummy upstream timeout"}
+{"timestamp":"2026-12-01T09:02:04Z","source":"demo-checkout","status":503,"level":"ERROR","duration_ms":950,"message":"Dummy upstream timeout"}
+{"timestamp":"2026-12-01T09:02:06Z","source":"demo-checkout","status":503,"level":"ERROR","duration_ms":900,"message":"Dummy upstream timeout"}
+{"timestamp":"2026-12-01T09:02:08Z","source":"demo-checkout","status":503,"level":"ERROR","duration_ms":990,"message":"Dummy upstream timeout"}

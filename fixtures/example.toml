@@ -1,0 +1,32 @@
+database = "demo.sqlite3"
+
+[ingest]
+parser = "auto"
+batch_size = 100
+on_error = "skip"
+
+[retention]
+max_age = "14d"
+max_rows = 50000
+
+[detector]
+latency_minimum = 4
+error_window = "1m"
+error_count = 3
+
+[redaction]
+keys = ["demo_identifier"]
+
+[[redaction.rules]]
+pattern = 'DEMO-[0-9]{4}'
+replacement = "[DEMO ID]"
+
+[[alerts]]
+name = "demo-errors"
+kind = "error_burst"
+source = "demo-*"
+cooldown = "5m"
+
+[dispatch]
+type = "file"
+path = "demo-alerts.jsonl"
